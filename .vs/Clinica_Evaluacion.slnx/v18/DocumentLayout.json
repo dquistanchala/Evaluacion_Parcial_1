@@ -3,48 +3,48 @@
   "WorkspaceRootPath": "C:\\Users\\servidor\\OneDrive - UNIANDES\\Documentos\\PROGRAMAS\\Clinica_Evaluacion\\Clinica_Evaluacion\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{EBBB269E-5841-49BA-9C79-6D9805B586BC}|Clinica_Evaluacion.csproj|c:\\users\\servidor\\onedrive - uniandes\\documentos\\programas\\clinica_evaluacion\\clinica_evaluacion\\views\\consultas\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{EBBB269E-5841-49BA-9C79-6D9805B586BC}|Clinica_Evaluacion.csproj|solutionrelative:views\\consultas\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{DBC2145B-9A19-6AFB-2C68-0E7A7D155913}|Clinica_Evaluacion.csproj|c:\\users\\servidor\\onedrive - uniandes\\documentos\\programas\\clinica_evaluacion\\clinica_evaluacion\\views\\consultas\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DBC2145B-9A19-6AFB-2C68-0E7A7D155913}|Clinica_Evaluacion.csproj|solutionrelative:views\\consultas\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{EBBB269E-5841-49BA-9C79-6D9805B586BC}|Clinica_Evaluacion.csproj|c:\\users\\servidor\\onedrive - uniandes\\documentos\\programas\\clinica_evaluacion\\clinica_evaluacion\\views\\consultas\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{EBBB269E-5841-49BA-9C79-6D9805B586BC}|Clinica_Evaluacion.csproj|solutionrelative:views\\consultas\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{DBC2145B-9A19-6AFB-2C68-0E7A7D155913}|Clinica_Evaluacion.csproj|c:\\users\\servidor\\onedrive - uniandes\\documentos\\programas\\clinica_evaluacion\\clinica_evaluacion\\controllers\\consultascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DBC2145B-9A19-6AFB-2C68-0E7A7D155913}|Clinica_Evaluacion.csproj|solutionrelative:controllers\\consultascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{EBBB269E-5841-49BA-9C79-6D9805B586BC}|Clinica_Evaluacion.csproj|c:\\users\\servidor\\onedrive - uniandes\\documentos\\programas\\clinica_evaluacion\\clinica_evaluacion\\controllers\\consultascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EBBB269E-5841-49BA-9C79-6D9805B586BC}|Clinica_Evaluacion.csproj|solutionrelative:controllers\\consultascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{DBC2145B-9A19-6AFB-2C68-0E7A7D155913}|Clinica_Evaluacion.csproj|c:\\users\\servidor\\onedrive - uniandes\\documentos\\programas\\clinica_evaluacion\\clinica_evaluacion\\views\\consultas\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DBC2145B-9A19-6AFB-2C68-0E7A7D155913}|Clinica_Evaluacion.csproj|solutionrelative:views\\consultas\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{EBBB269E-5841-49BA-9C79-6D9805B586BC}|Clinica_Evaluacion.csproj|c:\\users\\servidor\\onedrive - uniandes\\documentos\\programas\\clinica_evaluacion\\clinica_evaluacion\\views\\consultas\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{EBBB269E-5841-49BA-9C79-6D9805B586BC}|Clinica_Evaluacion.csproj|solutionrelative:views\\consultas\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{DBC2145B-9A19-6AFB-2C68-0E7A7D155913}|Clinica_Evaluacion.csproj|c:\\users\\servidor\\onedrive - uniandes\\documentos\\programas\\clinica_evaluacion\\clinica_evaluacion\\views\\consultas\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DBC2145B-9A19-6AFB-2C68-0E7A7D155913}|Clinica_Evaluacion.csproj|solutionrelative:views\\consultas\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{EBBB269E-5841-49BA-9C79-6D9805B586BC}|Clinica_Evaluacion.csproj|c:\\users\\servidor\\onedrive - uniandes\\documentos\\programas\\clinica_evaluacion\\clinica_evaluacion\\views\\consultas\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{EBBB269E-5841-49BA-9C79-6D9805B586BC}|Clinica_Evaluacion.csproj|solutionrelative:views\\consultas\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{DBC2145B-9A19-6AFB-2C68-0E7A7D155913}|Clinica_Evaluacion.csproj|c:\\users\\servidor\\onedrive - uniandes\\documentos\\programas\\clinica_evaluacion\\clinica_evaluacion\\views\\consultas\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DBC2145B-9A19-6AFB-2C68-0E7A7D155913}|Clinica_Evaluacion.csproj|solutionrelative:views\\consultas\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{EBBB269E-5841-49BA-9C79-6D9805B586BC}|Clinica_Evaluacion.csproj|c:\\users\\servidor\\onedrive - uniandes\\documentos\\programas\\clinica_evaluacion\\clinica_evaluacion\\views\\consultas\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{EBBB269E-5841-49BA-9C79-6D9805B586BC}|Clinica_Evaluacion.csproj|solutionrelative:views\\consultas\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{DBC2145B-9A19-6AFB-2C68-0E7A7D155913}|Clinica_Evaluacion.csproj|c:\\users\\servidor\\onedrive - uniandes\\documentos\\programas\\clinica_evaluacion\\clinica_evaluacion\\views\\consultas\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DBC2145B-9A19-6AFB-2C68-0E7A7D155913}|Clinica_Evaluacion.csproj|solutionrelative:views\\consultas\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{EBBB269E-5841-49BA-9C79-6D9805B586BC}|Clinica_Evaluacion.csproj|c:\\users\\servidor\\onedrive - uniandes\\documentos\\programas\\clinica_evaluacion\\clinica_evaluacion\\views\\medicos\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{EBBB269E-5841-49BA-9C79-6D9805B586BC}|Clinica_Evaluacion.csproj|solutionrelative:views\\medicos\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{DBC2145B-9A19-6AFB-2C68-0E7A7D155913}|Clinica_Evaluacion.csproj|c:\\users\\servidor\\onedrive - uniandes\\documentos\\programas\\clinica_evaluacion\\clinica_evaluacion\\views\\medicos\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DBC2145B-9A19-6AFB-2C68-0E7A7D155913}|Clinica_Evaluacion.csproj|solutionrelative:views\\medicos\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{EBBB269E-5841-49BA-9C79-6D9805B586BC}|Clinica_Evaluacion.csproj|c:\\users\\servidor\\onedrive - uniandes\\documentos\\programas\\clinica_evaluacion\\clinica_evaluacion\\views\\medicos\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{EBBB269E-5841-49BA-9C79-6D9805B586BC}|Clinica_Evaluacion.csproj|solutionrelative:views\\medicos\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{DBC2145B-9A19-6AFB-2C68-0E7A7D155913}|Clinica_Evaluacion.csproj|c:\\users\\servidor\\onedrive - uniandes\\documentos\\programas\\clinica_evaluacion\\clinica_evaluacion\\views\\medicos\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DBC2145B-9A19-6AFB-2C68-0E7A7D155913}|Clinica_Evaluacion.csproj|solutionrelative:views\\medicos\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{EBBB269E-5841-49BA-9C79-6D9805B586BC}|Clinica_Evaluacion.csproj|c:\\users\\servidor\\onedrive - uniandes\\documentos\\programas\\clinica_evaluacion\\clinica_evaluacion\\views\\medicos\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{EBBB269E-5841-49BA-9C79-6D9805B586BC}|Clinica_Evaluacion.csproj|solutionrelative:views\\medicos\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{DBC2145B-9A19-6AFB-2C68-0E7A7D155913}|Clinica_Evaluacion.csproj|c:\\users\\servidor\\onedrive - uniandes\\documentos\\programas\\clinica_evaluacion\\clinica_evaluacion\\views\\medicos\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DBC2145B-9A19-6AFB-2C68-0E7A7D155913}|Clinica_Evaluacion.csproj|solutionrelative:views\\medicos\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{EBBB269E-5841-49BA-9C79-6D9805B586BC}|Clinica_Evaluacion.csproj|c:\\users\\servidor\\onedrive - uniandes\\documentos\\programas\\clinica_evaluacion\\clinica_evaluacion\\views\\medicos\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{EBBB269E-5841-49BA-9C79-6D9805B586BC}|Clinica_Evaluacion.csproj|solutionrelative:views\\medicos\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{DBC2145B-9A19-6AFB-2C68-0E7A7D155913}|Clinica_Evaluacion.csproj|c:\\users\\servidor\\onedrive - uniandes\\documentos\\programas\\clinica_evaluacion\\clinica_evaluacion\\views\\medicos\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DBC2145B-9A19-6AFB-2C68-0E7A7D155913}|Clinica_Evaluacion.csproj|solutionrelative:views\\medicos\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{EBBB269E-5841-49BA-9C79-6D9805B586BC}|Clinica_Evaluacion.csproj|c:\\users\\servidor\\onedrive - uniandes\\documentos\\programas\\clinica_evaluacion\\clinica_evaluacion\\views\\medicos\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{EBBB269E-5841-49BA-9C79-6D9805B586BC}|Clinica_Evaluacion.csproj|solutionrelative:views\\medicos\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{DBC2145B-9A19-6AFB-2C68-0E7A7D155913}|Clinica_Evaluacion.csproj|c:\\users\\servidor\\onedrive - uniandes\\documentos\\programas\\clinica_evaluacion\\clinica_evaluacion\\views\\medicos\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DBC2145B-9A19-6AFB-2C68-0E7A7D155913}|Clinica_Evaluacion.csproj|solutionrelative:views\\medicos\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     }
   ],
   "DocumentGroupContainers": [
@@ -58,7 +58,7 @@
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 1,
               "Title": "ConsultasController.cs",
               "DocumentMoniker": "C:\\Users\\servidor\\OneDrive - UNIANDES\\Documentos\\PROGRAMAS\\Clinica_Evaluacion\\Clinica_Evaluacion\\Controllers\\ConsultasController.cs",
               "RelativeDocumentMoniker": "Controllers\\ConsultasController.cs",
@@ -66,12 +66,11 @@
               "RelativeToolTip": "Controllers\\ConsultasController.cs",
               "ViewState": "AgIAAFsAAAAAAAAAAAAYwGkAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-05T05:03:58.512Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-05T05:03:58.512Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 2,
               "Title": "Delete.cshtml",
               "DocumentMoniker": "C:\\Users\\servidor\\OneDrive - UNIANDES\\Documentos\\PROGRAMAS\\Clinica_Evaluacion\\Clinica_Evaluacion\\Views\\Consultas\\Delete.cshtml",
               "RelativeDocumentMoniker": "Views\\Consultas\\Delete.cshtml",
@@ -79,8 +78,7 @@
               "RelativeToolTip": "Views\\Consultas\\Delete.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAlAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-06-05T04:50:22.936Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-05T04:50:22.936Z"
             },
             {
               "$type": "Document",
@@ -92,8 +90,7 @@
               "RelativeToolTip": "Views\\Consultas\\Details.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAlAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-06-05T04:49:51.534Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-05T04:49:51.534Z"
             },
             {
               "$type": "Document",
@@ -110,7 +107,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 4,
               "Title": "Create.cshtml",
               "DocumentMoniker": "C:\\Users\\servidor\\OneDrive - UNIANDES\\Documentos\\PROGRAMAS\\Clinica_Evaluacion\\Clinica_Evaluacion\\Views\\Consultas\\Create.cshtml",
               "RelativeDocumentMoniker": "Views\\Consultas\\Create.cshtml",
@@ -118,12 +115,11 @@
               "RelativeToolTip": "Views\\Consultas\\Create.cshtml",
               "ViewState": "AgIAAAEAAAAAAAAAAAAcwBgAAAASAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-06-05T04:48:48.77Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-05T04:48:48.77Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 5,
               "Title": "Index.cshtml",
               "DocumentMoniker": "C:\\Users\\servidor\\OneDrive - UNIANDES\\Documentos\\PROGRAMAS\\Clinica_Evaluacion\\Clinica_Evaluacion\\Views\\Consultas\\Index.cshtml",
               "RelativeDocumentMoniker": "Views\\Consultas\\Index.cshtml",
@@ -131,8 +127,7 @@
               "RelativeToolTip": "Views\\Consultas\\Index.cshtml",
               "ViewState": "AgIAAAcAAAAAAAAAAAAMwCUAAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-06-05T04:48:13.303Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-05T04:48:13.303Z"
             },
             {
               "$type": "Document",
@@ -144,8 +139,7 @@
               "RelativeToolTip": "Views\\Medicos\\Delete.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-06-05T04:46:47.061Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-05T04:46:47.061Z"
             },
             {
               "$type": "Document",
@@ -157,8 +151,7 @@
               "RelativeToolTip": "Views\\Medicos\\Details.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAjAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-06-05T04:46:21.999Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-05T04:46:21.999Z"
             },
             {
               "$type": "Document",
@@ -170,8 +163,7 @@
               "RelativeToolTip": "Views\\Medicos\\Edit.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA/AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-06-05T04:45:49.584Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-05T04:45:49.584Z"
             },
             {
               "$type": "Document",
@@ -183,8 +175,7 @@
               "RelativeToolTip": "Views\\Medicos\\Create.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA/AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-06-05T04:45:20.047Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-05T04:45:20.047Z"
             },
             {
               "$type": "Document",
@@ -196,8 +187,7 @@
               "RelativeToolTip": "Views\\Medicos\\Index.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAdAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-06-05T04:44:20.771Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-05T04:44:20.771Z"
             }
           ]
         }
