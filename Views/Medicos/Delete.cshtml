@@ -1,0 +1,20 @@
+﻿@model Clinica_Evaluacion.Models.Medico
+@{ ViewData["Title"] = "Eliminar Médico"; }
+
+<h2>¿Eliminar este médico?</h2>
+<hr />
+<dl class="row">
+    <dt class="col-sm-3">Nombre</dt>
+    <dd class="col-sm-9">@Model.Nombre</dd>
+    <dt class="col-sm-3">Especialidad</dt>
+    <dd class="col-sm-9">@Model.Especialidad</dd>
+    <dt class="col-sm-3">Teléfono</dt>
+    <dd class="col-sm-9">@Model.Telefono</dd>
+    <dt class="col-sm-3">Email</dt>
+    <dd class="col-sm-9">@Model.Email</dd>
+</dl>
+<form asp-action="Delete">
+    <input type="hidden" asp-for="MedicoId" />
+    <input type="submit" value="Confirmar eliminación" class="btn btn-danger" />
+    <a asp-action="Index" class="btn btn-secondary">Cancelar</a>
+</form>

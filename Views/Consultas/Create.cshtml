@@ -1,0 +1,40 @@
+﻿@model Clinica_Evaluacion.Models.Consulta
+@{ ViewData["Title"] = "Nueva Consulta"; }
+
+<h2>Nueva Consulta</h2>
+<hr />
+<div class="row">
+    <div class="col-md-6">
+        <form asp-action="Create">
+            <div class="form-group mb-3">
+                <label asp-for="PacienteId" class="control-label">Paciente</label>
+                <select asp-for="PacienteId" class="form-control" asp-items="ViewBag.PacienteId">
+                    <option value="">-- Seleccione un paciente --</option>
+                </select>
+            </div>
+            <div class="form-group mb-3">
+                <label asp-for="MedicoId" class="control-label">Médico</label>
+                <select asp-for="MedicoId" class="form-control" asp-items="ViewBag.MedicoId">
+                    <option value="">-- Seleccione un médico --</option>
+                </select>
+            </div>
+            <div class="form-group mb-3">
+                <label asp-for="Fecha" class="control-label">Fecha</label>
+                <input asp-for="Fecha" class="form-control" type="date" 
+                    value="@DateTime.Now.ToString("yyyy-MM-dd")" />
+            </div>
+            <div class="form-group mb-3">
+                <label asp-for="Diagnostico" class="control-label">Diagnóstico</label>
+                <textarea asp-for="Diagnostico" class="form-control" rows="3"></textarea>
+            </div>
+            <div class="form-group mb-3">
+                <label asp-for="Tratamiento" class="control-label">Tratamiento</label>
+                <textarea asp-for="Tratamiento" class="form-control" rows="3"></textarea>
+            </div>
+            <div class="mt-3">
+                <input type="submit" value="Guardar" class="btn btn-success" />
+                <a asp-action="Index" class="btn btn-secondary">Cancelar</a>
+            </div>
+        </form>
+    </div>
+</div>

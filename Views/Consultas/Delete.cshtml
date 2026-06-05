@@ -1,0 +1,22 @@
+﻿@model Clinica_Evaluacion.Models.Consulta
+@{ ViewData["Title"] = "Eliminar Consulta"; }
+
+<h2>¿Eliminar esta consulta?</h2>
+<hr />
+<dl class="row">
+    <dt class="col-sm-3">Paciente</dt>
+    <dd class="col-sm-9">@Model.Paciente?.Nombre @Model.Paciente?.Apellido</dd>
+    <dt class="col-sm-3">Médico</dt>
+    <dd class="col-sm-9">@Model.Medico?.Nombre</dd>
+    <dt class="col-sm-3">Fecha</dt>
+    <dd class="col-sm-9">@Model.Fecha.ToString("dd/MM/yyyy")</dd>
+    <dt class="col-sm-3">Diagnóstico</dt>
+    <dd class="col-sm-9">@Model.Diagnostico</dd>
+    <dt class="col-sm-3">Tratamiento</dt>
+    <dd class="col-sm-9">@Model.Tratamiento</dd>
+</dl>
+<form asp-action="Delete">
+    <input type="hidden" asp-for="ConsultaId" />
+    <input type="submit" value="Confirmar eliminación" class="btn btn-danger" />
+    <a asp-action="Index" class="btn btn-secondary">Cancelar</a>
+</form>

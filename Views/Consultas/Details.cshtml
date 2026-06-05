@@ -1,0 +1,21 @@
+﻿@model Clinica_Evaluacion.Models.Consulta
+@{ ViewData["Title"] = "Detalles de la Consulta"; }
+
+<h2>Detalles de la Consulta</h2>
+<hr />
+<dl class="row">
+    <dt class="col-sm-3">ID</dt>
+    <dd class="col-sm-9">@Model.ConsultaId</dd>
+    <dt class="col-sm-3">Paciente</dt>
+    <dd class="col-sm-9">@Model.Paciente?.Nombre @Model.Paciente?.Apellido</dd>
+    <dt class="col-sm-3">Médico</dt>
+    <dd class="col-sm-9">@Model.Medico?.Nombre</dd>
+    <dt class="col-sm-3">Fecha</dt>
+    <dd class="col-sm-9">@Model.Fecha.ToString("dd/MM/yyyy")</dd>
+    <dt class="col-sm-3">Diagnóstico</dt>
+    <dd class="col-sm-9">@Model.Diagnostico</dd>
+    <dt class="col-sm-3">Tratamiento</dt>
+    <dd class="col-sm-9">@Model.Tratamiento</dd>
+</dl>
+<a asp-action="Edit" asp-route-id="@Model.ConsultaId" class="btn btn-warning">Editar</a>
+<a asp-action="Index" class="btn btn-secondary">Volver</a>
